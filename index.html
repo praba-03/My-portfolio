@@ -130,7 +130,7 @@ h4{margin:22px 0 4px;font:600 .82rem var(--fb);letter-spacing:.12em;text-transfo
 .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
 .shot{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0d1f0d;cursor:pointer;transition:transform .25s var(--ease),border-color .25s}
 .shot:hover{transform:translateY(-3px);border-color:var(--acc)}
-.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#091409}
+.shot img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:#091409}
 .shot figcaption{padding:10px 12px;font-size:.86rem;color:var(--muted);line-height:1.4}
 .shot-missing{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;padding:16px;text-align:center;color:var(--muted);font-size:.85rem;background:#0a180a}
 
@@ -337,59 +337,63 @@ main:focus{outline:none}
 
   <!-- PROJECT 01 (FEATURED): RESOLVEX -->
   <article class="card featured">
-    <span class="badge">Featured · Working MVP</span>
-    <p class="meta">Full-Stack Development · Backend tests included</p>
-    <h3>ResolveX: IT Service Management System</h3>
-    <p>A centralized, role-based platform to report IT incidents, assign technicians, track resolution lifecycles, and view operational analytics.</p>
+    <span class="badge">Featured · Completed</span>
+    <p class="meta">Full Stack Development · Completed</p>
+    <h3>ResolveX</h3>
+    <p>A full-stack IT Service Management platform for incident tracking, technician assignment, and support workflow management.</p>
     <ul class="tags">
-      <li>React.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Java 17</li><li>Spring Boot</li>
-      <li>Spring Security</li><li>JWT</li><li>MySQL</li><li>Maven</li>
+      <li>React</li><li>TypeScript</li><li>Java</li><li>Spring Boot</li><li>MySQL</li><li>JWT</li>
     </ul>
     <details><summary>Read details</summary>
-      <h4>Problem</h4>
-      <p>In many organizations, IT problems come in through disconnected channels. Without one centralized system, it is hard to track incidents, assign the right technician, and monitor resolution progress.</p>
-      <h4>My Role &amp; Engineering Depth</h4>
+      <h4>Overview</h4>
+      <p>ResolveX centralizes IT incident reporting, technician routing, status tracking, audit timelines, notifications, and filtered operational reporting in one role-aware web application. Designed and built locally as a full-stack portfolio project using React, TypeScript, Tailwind CSS, Java 17, Spring Boot, Spring Security, JPA/Hibernate, and MySQL.</p>
+      <h4>Key Features</h4>
       <ul class="list">
-        <li>Built a role-based full-stack application with JWT authentication and separate permissions for <strong>ADMIN</strong>, <strong>USER</strong>, and <strong>TECHNICIAN</strong>.</li>
-        <li>Developed REST APIs with Spring Boot and integrated them with a React + TypeScript + Tailwind CSS frontend.</li>
-        <li>Implemented incident creation, technician assignment, availability management, and status transitions (<code>OPEN → ASSIGNED → IN_PROGRESS → RESOLVED → CLOSED</code>).</li>
-        <li>Built the Admin Dashboard, Users, Teams, and Reports pages with summary counts, priority distributions, and visual breakdowns.</li>
-        <li>Added an <strong>H2 test profile</strong> for backend testing, security validation rules, and <strong>@Transactional</strong> protection on critical admin operations.</li>
-      </ul>
-      <h4>Key Modules</h4>
-      <ul class="list">
-        <li>Authentication &amp; Authorization (registration, login, JWT RBAC).</li>
-        <li>Incident Management (create, assign, search, priority &amp; lifecycle tracking).</li>
-        <li>Technician &amp; Team Management (roster, availability toggle, active workload).</li>
-        <li>Reports &amp; Analytics Dashboard (totals, pending, resolved, priority distribution).</li>
+        <li>Role-based access control (Admin, User, Technician) with BCrypt password hashing and stateless JWT authentication.</li>
+        <li>Incident lifecycle management with server-validated transitions (<code>OPEN → ASSIGNED → IN_PROGRESS → RESOLVED → CLOSED</code>) and audit-safe deletion protection.</li>
+        <li>Technician assignment and priority management using a standardized priority catalog (<code>LOW</code>, <code>MEDIUM</code>, <code>HIGH</code>, <code>CRITICAL</code>).</li>
+        <li>Public and internal comments with backend-enforced privacy so internal notes stay hidden from end users.</li>
+        <li>Activity timeline recording incident creation, updates, assignments, status changes, and comments.</li>
+        <li>Notification center with unread tracking, mark-read controls, owner-only access, and database-enforced deduplication.</li>
+        <li>Reports and CSV export with multi-criteria filters, status/priority distribution charts, and formula-injection-safe escaping.</li>
+        <li>User and team management for enabling/disabling accounts (with self-disable and last-admin protection), technician rosters, availability toggling, and login account provisioning.</li>
       </ul>
       <h4>Project Screenshots</h4>
       <p class="meta">Click any screenshot to view fullscreen.</p>
       <div class="gallery">
-        <figure class="shot" data-caption="Landing Page &amp; Incident Command Preview">
-          <img src="assets/resolvex/hero.png" alt="ResolveX landing page featuring incident command preview" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/hero.png</div>'">
-          <figcaption>Landing Page &amp; Incident Command Preview</figcaption>
+        <figure class="shot" data-caption="ResolveX Landing Page">
+          <img src="assets/resolvex/landing-page.png" alt="ResolveX landing page featuring workflow overview" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/landing-page.png</div>'">
+          <figcaption>Landing Page</figcaption>
         </figure>
-        <figure class="shot" data-caption="Admin Dashboard &amp; Real-Time Metrics">
-          <img src="assets/resolvex/dashboard.png" alt="ResolveX admin dashboard showing incident metrics" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/dashboard.png</div>'">
-          <figcaption>Admin Dashboard &amp; Real-Time Metrics</figcaption>
+        <figure class="shot" data-caption="Admin Dashboard &amp; Incident Metrics">
+          <img src="assets/resolvex/admin-dashboard.png" alt="ResolveX admin dashboard showing incident summary metrics and recent tickets" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/admin-dashboard.png</div>'">
+          <figcaption>Admin Dashboard</figcaption>
         </figure>
-        <figure class="shot" data-caption="Incident Tracking &amp; Status Lifecycle">
-          <img src="assets/resolvex/incidents.png" alt="ResolveX incidents table with priority and status badges" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/incidents.png</div>'">
-          <figcaption>Incident Tracking &amp; Status Lifecycle</figcaption>
+        <figure class="shot" data-caption="Incident List &amp; Lifecycle Tracking">
+          <img src="assets/resolvex/incident-list.png" alt="ResolveX incident list with priority and status badges" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/incident-list.png</div>'">
+          <figcaption>Incident List</figcaption>
         </figure>
-        <figure class="shot" data-caption="Reports &amp; Priority Distribution Analytics">
-          <img src="assets/resolvex/reports.png" alt="ResolveX reports page with status and priority distribution charts" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/reports.png</div>'">
-          <figcaption>Reports &amp; Priority Distribution Analytics</figcaption>
+        <figure class="shot" data-caption="Incident Details, Public &amp; Internal Comments, and Activity Timeline">
+          <img src="assets/resolvex/incident-details.png" alt="ResolveX incident details showing assignment, status controls, comments, internal note, and activity timeline" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/incident-details.png</div>'">
+          <figcaption>Incident Details, Comments &amp; Activity Timeline</figcaption>
         </figure>
-        <figure class="shot" data-caption="Technician Roster &amp; Availability Management">
-          <img src="assets/resolvex/teams.png" alt="ResolveX teams page showing technician roster and availability" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/teams.png</div>'">
-          <figcaption>Technician Roster &amp; Availability Management</figcaption>
+        <figure class="shot" data-caption="Reports, Analytics &amp; CSV Export">
+          <img src="assets/resolvex/reports-analytics.png" alt="ResolveX reports page with filters, status and priority charts, and CSV export" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/reports-analytics.png</div>'">
+          <figcaption>Reports &amp; Analytics</figcaption>
+        </figure>
+        <figure class="shot" data-caption="Notification Center">
+          <img src="assets/resolvex/notification-center.png" alt="ResolveX notification center showing unread badges and mark-read actions" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/notification-center.png</div>'">
+          <figcaption>Notification Center</figcaption>
+        </figure>
+        <figure class="shot" data-caption="Team &amp; Technician Management">
+          <img src="assets/resolvex/teams.png" alt="ResolveX team and technician management page showing roster and availability" loading="lazy" onerror="this.parentElement.innerHTML='<div class=&quot;shot-missing&quot;>Add assets/resolvex/teams.png</div>'">
+          <figcaption>Team &amp; Technician Management</figcaption>
         </figure>
       </div>
       <div class="proj-links">
-        <a href="https://github.com/praba-03" target="_blank" rel="noopener">GitHub Profile →</a>
+        <a href="https://github.com/praba-03/ResolveX---Myproject" target="_blank" rel="noopener">View Source on GitHub →</a>
       </div>
+      <p class="note">Status: Completed and verified locally using an isolated MySQL demo database (<code>resolvex_demo</code>) and automated H2 integration tests. Not deployed to production. All screenshots use synthetic demo data.</p>
     </details>
   </article>
 
