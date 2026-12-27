@@ -1,0 +1,477 @@
+/* Dedicated sub-pages: Studio Display / Mobile Mockups, Clothesline & Clothespins, Dark Ambient Wall, Legal */
+
+.page-hero {
+  padding: calc(var(--bar-h) + clamp(36px, 6vw, 72px)) 0 clamp(32px, 4.5vw, 56px);
+}
+
+.page-hero h1 {
+  margin: 0 0 12px;
+  font: 600 var(--fs-h1-page)/0.98 var(--font);
+  letter-spacing: -0.028em;
+}
+
+.page-hero p {
+  margin: 0;
+  max-width: 56ch;
+  color: var(--muted);
+  font-size: var(--fs-body-lg);
+}
+
+/* Studio Display & Device Mockup Showcase Cards (Web Dev, Full Stack, UI/UX) */
+.case-list {
+  display: grid;
+  gap: 36px;
+  padding-bottom: 84px;
+}
+
+.case-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: 32px clamp(24px, 4vw, 56px);
+  align-items: start;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  padding: clamp(24px, 4vw, 52px);
+  box-shadow: 0 28px 60px -36px rgba(26, 24, 24, 0.22);
+}
+
+.case-kicker {
+  font: 600 var(--fs-kicker)/1.35 var(--font);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 11px;
+}
+
+.case-card h2 {
+  margin: 0 0 6px;
+  font: 600 var(--fs-h2-case)/1.05 var(--font);
+  letter-spacing: -0.025em;
+}
+
+.case-sub {
+  margin: 0 0 15px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.case-desc {
+  margin: 0 0 18px;
+  font-size: 0.935rem;
+  color: var(--foreground);
+  line-height: 1.6;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.chip-row li {
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--chip-bg);
+  border: 1px solid var(--line);
+  font: 500 0.76rem/1 var(--font);
+  color: var(--foreground);
+}
+
+/* Studio Display Monitor Mockup */
+.monitor-mock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.monitor-bezel {
+  width: 100%;
+  border-radius: 18px;
+  padding: 12px;
+  background: linear-gradient(180deg, #1E1D1D, #0F0E0E);
+  box-shadow: 0 26px 54px -22px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 340ms var(--e-spring);
+}
+
+.monitor-mock:hover .monitor-bezel {
+  transform: translateY(-4px);
+}
+
+.monitor-screen {
+  border-radius: 8px;
+  overflow: hidden;
+  background: #0D0D0D;
+  aspect-ratio: 16 / 10;
+}
+
+.monitor-screen img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.monitor-neck {
+  width: 72px;
+  height: 36px;
+  background: linear-gradient(90deg, #B9B4B0, #E6E2DE, #A9A39F);
+}
+
+.monitor-foot {
+  width: 148px;
+  height: 10px;
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(180deg, #DEDAD6, #9E9894);
+  box-shadow: 0 8px 16px -6px rgba(0, 0, 0, 0.28);
+}
+
+/* Phone Mockup (for Tripzo responsive preview / portrait) */
+.phone-mock {
+  width: min(290px, 100%);
+  margin: 0 auto;
+  border-radius: 38px;
+  padding: 12px;
+  background: linear-gradient(180deg, #252323, #0F0E0E);
+  box-shadow: 0 28px 56px -22px rgba(0, 0, 0, 0.48);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.phone-notch {
+  width: 82px;
+  height: 18px;
+  border-radius: 999px;
+  background: #000;
+  margin: 0 auto 8px;
+}
+
+.phone-screen {
+  border-radius: 26px;
+  overflow: hidden;
+  aspect-ratio: 9 / 16;
+  background: #0D0D0D;
+}
+
+.phone-screen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.shot-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.thumb-shot {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--background);
+  cursor: pointer;
+  transition: transform 200ms var(--e-spring), border-color 200ms;
+}
+
+.thumb-shot:hover {
+  transform: translateY(-2px);
+  border-color: var(--foreground);
+}
+
+.thumb-shot img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+}
+
+.thumb-shot--portrait img {
+  object-fit: contain;
+  background: #0D0E0D;
+  padding: 4px;
+}
+
+.thumb-shot figcaption {
+  padding: 7px 10px;
+  font-size: var(--fs-caption);
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+.honest-banner {
+  border-left: 3px solid var(--foreground);
+  background: rgba(var(--fg-rgb), 0.045);
+  padding: 11px 15px;
+  border-radius: 0 12px 12px 0;
+  font-size: 0.84rem;
+  color: var(--foreground);
+  margin: 18px 0 0;
+}
+
+.page-hero .honest-banner {
+  margin-top: 18px;
+}
+
+/* Skills Matrix Card on Sub-pages */
+.skills-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  padding: clamp(24px, 3.5vw, 44px);
+  margin-bottom: 56px;
+}
+
+.skills-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.skills-col h3 {
+  margin: 0 0 10px;
+  font: 600 0.75rem/1 var(--font);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.skills-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 7px;
+  font-size: var(--fs-body-sm);
+}
+
+/* ===== VISUAL DESIGN: CLOTHESLINE & WOODEN CLOTHESPINS ===== */
+.line-band {
+  padding: clamp(48px, 6vw, 84px) 0 clamp(60px, 7vw, 96px);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: clip;
+}
+
+.line-band--dark {
+  background: #1A1818;
+  color: #E8E4E0;
+}
+
+.line-band--rust {
+  background: #3F2316;
+  color: #F4EAE2;
+}
+
+.line-band--sage {
+  background: #2C3328;
+  color: #ECEFEA;
+}
+
+.line-band-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 20px 48px;
+  align-items: end;
+  margin-bottom: 42px;
+}
+
+.line-band-num {
+  font: 500 var(--fs-kicker)/1.4 var(--font);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.65;
+  margin: 0 0 10px;
+}
+
+.line-band h2 {
+  margin: 0;
+  font: 600 var(--fs-h2-band)/1 var(--font);
+  letter-spacing: -0.028em;
+}
+
+.line-band h2 span {
+  opacity: 0.5;
+}
+
+.line-band-head p {
+  margin: 0;
+  opacity: 0.78;
+  font-size: 0.9rem;
+}
+
+.clothesline {
+  position: relative;
+  border-top: 2px solid rgba(255, 255, 255, 0.28);
+  padding-top: 26px;
+}
+
+.clothesline-row {
+  display: flex;
+  gap: 28px;
+  overflow-x: auto;
+  padding: 6px 6px 24px;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+}
+
+.pinned-print {
+  flex: 0 0 min(320px, 78vw);
+  scroll-snap-align: start;
+  position: relative;
+  margin: 0;
+  background: #F4F1ED;
+  color: #1A1818;
+  padding: 12px 12px 18px;
+  border-radius: 4px;
+  box-shadow: 0 22px 44px -18px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  transform-origin: 50% 0;
+  transition: transform 320ms var(--e-spring);
+}
+
+.pinned-print:hover {
+  transform: rotate(-1.2deg) translateY(-4px);
+}
+
+.pinned-print::before {
+  content: "";
+  position: absolute;
+  top: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 31px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #B68C60, #DDB98F 50%, #9F7449);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.35);
+}
+
+.pinned-print img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #EAE6E2;
+}
+
+.pinned-print figcaption {
+  margin-top: 11px;
+  font: 500 0.79rem/1.35 var(--font);
+  color: #1A1818;
+}
+
+/* ===== CRICKET & INTERESTS: DARK AMBIENT GALLERY WALL ===== */
+.ambient-wall {
+  background:
+    radial-gradient(900px 560px at 20% 20%, rgba(122, 134, 112, 0.16), transparent 65%),
+    radial-gradient(800px 520px at 85% 80%, rgba(164, 85, 44, 0.12), transparent 65%),
+    #121212;
+  color: #E8E4E0;
+  padding: calc(var(--bar-h) + 42px) 0 84px;
+  min-height: 100vh;
+}
+
+.ambient-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+  margin-top: 36px;
+}
+
+.ambient-tile {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(232, 228, 224, 0.12);
+  border-radius: 22px;
+  padding: 28px;
+  backdrop-filter: blur(8px);
+}
+
+.ambient-tile--wide {
+  grid-column: span 2;
+}
+
+.ambient-tile h2,
+.ambient-tile h3 {
+  margin: 0 0 10px;
+  font: 600 clamp(1.18rem, 2vw, 1.68rem)/1.12 var(--font);
+  letter-spacing: -0.02em;
+  color: #F4F0EC;
+}
+
+.ambient-tile p {
+  margin: 0;
+  font-size: 0.935rem;
+  color: rgba(232, 228, 224, 0.78);
+  line-height: 1.58;
+}
+
+.trophy-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 22px 0;
+}
+
+.trophy-stat {
+  padding: 15px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(232, 228, 224, 0.1);
+}
+
+.trophy-stat strong {
+  display: block;
+  font: 600 1.44rem/1 var(--font);
+  color: #F2CE8A;
+  margin-bottom: 5px;
+}
+
+.trophy-stat span {
+  font-size: 0.75rem;
+  color: rgba(232, 228, 224, 0.68);
+}
+
+/* Legal page */
+.legal-doc {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: calc(var(--bar-h) + 48px) 0 88px;
+}
+
+.legal-card {
+  padding: 22px 24px;
+  border-radius: 18px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  margin: 24px 0;
+  font-size: 0.935rem;
+}
+
+.legal-doc h2 {
+  margin: 32px 0 11px;
+  font: 600 1.36rem/1.15 var(--font);
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 900px) {
+  .case-card { grid-template-columns: 1fr; }
+  .line-band-head { grid-template-columns: 1fr; }
+  .ambient-tile--wide { grid-column: auto; }
+}
+
+@media (max-width: 600px) {
+  .trophy-stats { grid-template-columns: 1fr; }
+  .shot-strip { grid-template-columns: 1fr; }
+}

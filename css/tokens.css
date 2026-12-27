@@ -1,0 +1,167 @@
+/* Measured reference design tokens — Light (#E8E4E0) & Rope-Toggled Dark (#1A1818) */
+:root {
+  --background: #E8E4E0;
+  --foreground: #1A1818;
+  --ink: #1A1818;
+  --muted: #857878;
+  --subtle: #B5A8A8;
+  --line: #D5CDCA;
+  --surface: #DED8D4;
+  --surface-2: #D3CBC8;
+  --panel: #F0ECE9;
+  --accent: #6B5C5C;
+  --accent-from: #C4B0B0;
+  --accent-to: #6B5C5C;
+  --hero-from: #EEEAE6;
+  --hero-mid: #E8E4E0;
+  --hero-to: #D8CDCA;
+
+  --fg-rgb: 26, 24, 24;
+  --bg-rgb: 232, 228, 224;
+  --chip-bg: rgba(242, 238, 235, 0.55);
+  --chip-bg-h: rgba(242, 238, 235, 0.92);
+  --chip-line: rgba(196, 176, 176, 0.55);
+
+  --btn-bg: #1A1818;
+  --btn-fg: #E8E4E0;
+  --btn-badge-bg: #E8E4E0;
+  --btn-badge-fg: #1A1818;
+  --outline-h: rgba(196, 176, 176, 0.22);
+
+  /* Hallway & arched doors */
+  --wall: #DAD4CF;
+  --wall-hi: #E4DFDB;
+  --floor: #C2AE98;
+  --floor-2: #A8937E;
+  --casing: #F2EFEC;
+  --base: #EAE6E2;
+  --room-in: #FFDCAE;
+  --room-mid: #C98447;
+  --room-out: #22160D;
+  --room: #FBFAF8;
+  --room-sh: rgba(26, 24, 24, 0.12);
+  --rim: rgba(255, 255, 255, 0.92);
+  --lift: rgba(26, 24, 24, 0.28);
+
+  --door-web: #22304A;
+  --door-fullstack: #4A3540;
+  --door-uiux: #7A8670;
+  --door-visual: #A4552C;
+  --door-cricket: #262523;
+
+  --dot-active: #5A9A58;
+  --danger: #B33A2E;
+
+  /* Footer stays dark charcoal in both modes */
+  --footer-bg: #141313;
+  --footer-fg: #E8E4E0;
+  --footer-muted: #988F8B;
+  --footer-line: rgba(232, 228, 224, 0.12);
+
+  /* Typography */
+  --font: 'Onest', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Shared compact typography & icon scale */
+  --fs-body: 15px;
+  --fs-body-lg: clamp(0.935rem, 1.22vw, 1.045rem);
+  --fs-body-sm: 0.88rem;
+  --fs-caption: 0.73rem;
+  --fs-nav: 0.855rem;
+  --fs-btn: 0.89rem;
+  --fs-btn-sm: 0.835rem;
+  --fs-recruiter: 0.8rem;
+  --fs-menu: 0.74rem;
+  --fs-clock: 0.78rem;
+  --fs-kicker: 0.685rem;
+
+  --fs-h1-hero: clamp(2.56rem, 5.04vw, 4.28rem);
+  --fs-h1-page: clamp(2.34rem, 5.58vw, 4.68rem);
+  --fs-h1-footer: clamp(2.07rem, 5.58vw, 4.68rem);
+  --fs-h1-legal: clamp(1.98rem, 4.5vw, 3.24rem);
+
+  --fs-h2-section: clamp(1.82rem, 4vw, 3.28rem);
+  --fs-h2-extra: clamp(1.82rem, 3.82vw, 2.96rem);
+  --fs-h2-story: clamp(1.91rem, 3.46vw, 2.96rem);
+  --fs-h2-case: clamp(1.73rem, 2.9vw, 2.5rem);
+  --fs-h2-band: clamp(1.82rem, 4.1vw, 3.45rem);
+  --fs-h3: clamp(1.32rem, 2.1vw, 1.82rem);
+
+  --fs-decor-iam: clamp(2.29rem, 4.66vw, 3.96rem);
+  --fs-decor-ps: clamp(5.72rem, 11.44vw, 9.24rem);
+  --fs-decor-odo: clamp(3.7rem, 7.74vw, 6.69rem);
+  --fs-decor-cal: clamp(1.5rem, 3.39vw, 2.73rem);
+  --fs-decor-seal: 2.55rem;
+
+  --icon-arrow-badge: 30px;
+  --icon-fab: 42px;
+  --icon-doors-arrow: 35px;
+  --icon-close-sm: 32px;
+  --icon-lb-close: 39px;
+  --icon-lb-nav: 42px;
+  --icon-dot: 11px;
+
+  /* Layout & radii */
+  --container-shell: 88rem;
+  --bar-h: 5rem;
+  --radius-pill: 9999px;
+  --radius-card: 2rem;
+  --radius-card-sm: 1.25rem;
+  --radius-control: 0.875rem;
+
+  /* Easing curves */
+  --e-line: cubic-bezier(0.215, 0.61, 0.355, 1);
+  --e-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --e-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --e-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Story pastel ambient wash */
+  --story-a: rgba(244, 179, 134, 0.42);
+  --story-b: rgba(182, 206, 240, 0.35);
+
+  color-scheme: light;
+}
+
+html[data-theme="dark"] {
+  --background: #1A1818;
+  --foreground: #E8E4E0;
+  --ink: #E8E4E0;
+  --muted: #9F9391;
+  --subtle: #665B5B;
+  --line: rgba(232, 228, 224, 0.13);
+  --surface: #242121;
+  --surface-2: #2D2929;
+  --panel: #222020;
+  --accent: #C4B0B0;
+  --hero-from: #1E1C1C;
+  --hero-mid: #1A1818;
+  --hero-to: #262121;
+
+  --fg-rgb: 232, 228, 224;
+  --bg-rgb: 26, 24, 24;
+  --chip-bg: rgba(42, 38, 38, 0.65);
+  --chip-bg-h: rgba(54, 49, 49, 0.92);
+  --chip-line: rgba(232, 228, 224, 0.18);
+
+  --btn-bg: #E8E4E0;
+  --btn-fg: #1A1818;
+  --btn-badge-bg: #1A1818;
+  --btn-badge-fg: #E8E4E0;
+  --outline-h: rgba(232, 228, 224, 0.08);
+
+  --wall: #252222;
+  --wall-hi: #2D2A29;
+  --floor: #362D26;
+  --floor-2: #241E19;
+  --casing: #3B3736;
+  --base: #2B2827;
+  --room: #201E1E;
+  --room-sh: rgba(0, 0, 0, 0.45);
+  --rim: rgba(255, 255, 255, 0.09);
+  --lift: rgba(0, 0, 0, 0.52);
+
+  --footer-bg: #111010;
+  --story-a: rgba(164, 102, 68, 0.22);
+  --story-b: rgba(74, 98, 138, 0.22);
+
+  color-scheme: dark;
+}

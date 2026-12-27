@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#E8E4E0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Full Stack Projects — Prabakaran S</title>
+<meta name="description" content="Full stack and academic projects by Prabakaran S: ResolveX ITSM, Tripzo Travel Booking System, and Cardiovascular Age Estimation.">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/favicon.svg?v=2">
+<script>(function(){try{if(localStorage.getItem('ps_theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/overlays.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="rope-wrap"><button type="button" class="rope-btn" id="rope-btn" aria-pressed="false" aria-label="Pull rope to switch theme"><span class="rope-cord" id="rope-cord"></span><span class="rope-knob"></span><span class="rope-hint">Pull for lights</span></button></div>
+
+<header class="site-header" id="site-header">
+  <div class="shell header-row">
+    <nav class="nav-desktop" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../web-development/">Web Development</a>
+      <a href="./" aria-current="page">Full Stack Projects</a>
+      <a href="../ui-ux-design/">UI/UX Design</a>
+      <a href="../visual-design/">Visual Design</a>
+      <a href="../index.html#my-story">My story</a>
+      <button type="button" data-open-hire>Contact</button>
+    </nav>
+    <button type="button" class="menu-trigger" id="menu-trigger" aria-expanded="false" aria-controls="mobile-drawer">&#9776; Menu</button>
+    <div class="clock-pill"><span class="clock-label">Local time</span><strong data-clock-time>--:--</strong><span class="clock-sep">&bull;</span><span class="clock-date" data-clock-date>IST</span></div>
+  </div>
+</header>
+
+<div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="mobile-drawer-top"><strong>Prabakaran S</strong><button type="button" class="menu-trigger" id="drawer-close" style="display:inline-flex">Close &#10005;</button></div>
+  <ul class="mobile-drawer-list">
+    <li><a href="../index.html"><small>01</small>Home</a></li>
+    <li><a href="../web-development/"><small>02</small>Web Development</a></li>
+    <li><a href="./"><small>03</small>Full Stack Projects</a></li>
+    <li><a href="../ui-ux-design/"><small>04</small>UI/UX Design</a></li>
+    <li><a href="../visual-design/"><small>05</small>Visual Design</a></li>
+    <li><button type="button" data-open-hire><small>06</small>Contact</button></li>
+  </ul>
+  <p style="margin:0;color:var(--muted);font-size:0.84rem">Coimbatore, Tamil Nadu &middot; IST <span data-clock-time>--:--</span></p>
+</div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="shell">
+      <h1>Full Stack Projects</h1>
+      <p>End-to-end engineering systems and ongoing college research prototypes — presented honestly with exact implementation status and no fabricated metrics.</p>
+    </div>
+  </section>
+
+  <section class="shell case-list">
+    <!-- 01 ResolveX -->
+    <article class="case-card">
+      <div>
+        <p class="case-kicker">01 &middot; Full Stack ITSM &middot; Completed Locally</p>
+        <h2>ResolveX</h2>
+        <p class="case-sub">Incident tracking, RBAC, notifications &amp; reporting</p>
+        <p class="case-desc">Role-based IT Service Management platform built with React, TypeScript, Java 17, Spring Boot, Spring Security, JPA/Hibernate, JWT, BCrypt, and MySQL. Features validated incident lifecycle transitions, private internal notes, activity timeline, deduplicated notifications, CSV exports, and team provisioning.</p>
+        <ul class="chip-row"><li>React</li><li>TypeScript</li><li>Java 17</li><li>Spring Boot</li><li>MySQL</li><li>JWT</li></ul>
+        <a class="pill-btn" href="https://github.com/praba-03/ResolveX---Myproject" target="_blank" rel="noopener">GitHub Repository <span class="pill-arrow">&rarr;</span></a>
+        <p class="honest-banner">Verified locally using isolated MySQL demo database (<code>resolvex_demo</code>) and automated H2 integration tests. Not deployed to production.</p>
+        <div class="shot-strip">
+          <figure class="thumb-shot" data-lb data-lb-group="rx-fs" data-caption="ResolveX Incident List"><img src="../assets/resolvex/incident-list.png" alt="ResolveX incident list" loading="lazy"><figcaption>Incident List</figcaption></figure>
+          <figure class="thumb-shot thumb-shot--portrait" data-lb data-lb-group="rx-fs" data-caption="ResolveX Incident Details &amp; Activity Timeline"><img src="../assets/resolvex/incident-details.png" alt="ResolveX incident details" loading="lazy"><figcaption>Incident Details</figcaption></figure>
+          <figure class="thumb-shot" data-lb data-lb-group="rx-fs" data-caption="ResolveX Notification Center"><img src="../assets/resolvex/notification-center.png" alt="ResolveX notifications" loading="lazy"><figcaption>Notifications</figcaption></figure>
+          <figure class="thumb-shot" data-lb data-lb-group="rx-fs" data-caption="ResolveX Teams &amp; Technician Management"><img src="../assets/resolvex/teams.png" alt="ResolveX teams" loading="lazy"><figcaption>Teams</figcaption></figure>
+        </div>
+      </div>
+      <div class="monitor-mock" data-lb data-lb-group="rx-fs" data-lb-src="../assets/resolvex/admin-dashboard.png" data-caption="ResolveX Admin Dashboard">
+        <div class="monitor-bezel"><div class="monitor-screen"><img src="../assets/resolvex/admin-dashboard.png" alt="ResolveX admin dashboard" width="1440" height="900"></div></div>
+        <div class="monitor-neck" aria-hidden="true"></div><div class="monitor-foot" aria-hidden="true"></div>
+      </div>
+    </article>
+
+    <!-- 02 Tripzo -->
+    <article class="case-card">
+      <div>
+        <p class="case-kicker">02 &middot; Travel Booking System &middot; Backend In Progress</p>
+        <h2>Tripzo</h2>
+        <p class="case-sub">Flights, hotels, cars &amp; experiences in one flow</p>
+        <p class="case-desc">Unified travel booking platform with separate customer, employee, and administrator screens. Frontend built with React.js, JavaScript, and Tailwind CSS; Java 17 / Spring Boot / MySQL backend integration is currently in progress.</p>
+        <ul class="chip-row"><li>React.js</li><li>JavaScript</li><li>Tailwind CSS</li><li>REST APIs</li><li>MySQL</li></ul>
+        <p class="honest-banner">No live bookings or payment processing active yet. Shown in phone mockup to reflect mobile-first authentication layout.</p>
+        <div class="shot-strip">
+          <figure class="thumb-shot" data-lb data-lb-group="tz-fs" data-caption="Tripzo Sign-In UI"><img src="../assets/tripzo/signin.jpg" alt="Tripzo sign-in" loading="lazy"><figcaption>Sign-In UI</figcaption></figure>
+          <figure class="thumb-shot" data-lb data-lb-group="tz-fs" data-caption="Tripzo Search Flow"><img src="../assets/tripzo/search.jpg" alt="Tripzo search" loading="lazy"><figcaption>Search Flow</figcaption></figure>
+          <figure class="thumb-shot" data-lb data-lb-group="tz-fs" data-caption="Tripzo Flight Pricing"><img src="../assets/tripzo/flights.png" alt="Tripzo flights" loading="lazy"><figcaption>Flight Results</figcaption></figure>
+        </div>
+      </div>
+      <div class="phone-mock" data-lb data-lb-group="tz-fs" data-lb-src="../assets/tripzo/signin.jpg" data-caption="Tripzo Split-Screen Sign-In" style="cursor:pointer">
+        <div class="phone-notch" aria-hidden="true"></div>
+        <div class="phone-screen"><img src="../assets/tripzo/signin.jpg" alt="Tripzo authentication screen inside mobile mockup" width="1891" height="819"></div>
+      </div>
+    </article>
+
+    <!-- 03 Cardiovascular Age Estimation -->
+    <article class="case-card">
+      <div>
+        <p class="case-kicker">03 &middot; College Live Project &middot; In Progress</p>
+        <h2>Cardiovascular Age Estimation</h2>
+        <p class="case-sub">IoT + PPG pulse-wave signals + XGBoost prototype</p>
+        <p class="case-desc">Affordable screening prototype team project collecting finger and toe PPG signals via an ESP32 microcontroller, preprocessing signals in Python, and exploring XGBoost to estimate vascular age alongside chronological age, blood pressure, and weight.</p>
+        <ul class="chip-row"><li>ESP32</li><li>PPG Sensors</li><li>Python</li><li>XGBoost</li><li>Signal Processing</li></ul>
+        <p class="honest-banner">Research prototype only — not a clinically validated device. Hardware integration, data collection, and modeling are ongoing with no confirmed accuracy metrics yet.</p>
+      </div>
+      <div style="border-radius:18px;border:1px solid var(--line);background:#1A1818;color:#E8E4E0;padding:24px">
+        <svg viewBox="0 0 600 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Planned workflow diagram: PPG Sensors to ESP32 to Python Signal Prep to XGBoost to Output UI" style="width:100%;height:auto">
+          <text x="16" y="30" fill="#B5A8A8" font-family="ui-monospace,Consolas,monospace" font-size="11" letter-spacing="1.5">PLANNED HARDWARE + ML PIPELINE</text>
+          <path d="M16 105 L80 105 L96 86 L108 122 L124 58 L140 115 L154 98 L172 105 L240 105 L256 86 L268 122 L284 58 L300 115 L314 98 L332 105 L400 105 L416 86 L428 122 L444 58 L460 115 L474 98 L492 105 L580 105" stroke="#D9B684" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <g font-family="Onest,sans-serif" font-size="12">
+            <rect x="16" y="164" width="102" height="78" rx="10" fill="#2A2727" stroke="#5A5350"/>
+            <text x="28" y="188" fill="#B5A8A8" font-size="9">01</text><text x="28" y="210" fill="#F4F0EC" font-weight="600">PPG Sensors</text><text x="28" y="228" fill="#9E9693" font-size="10">Finger + Toe</text>
+            <path d="M118 203 H134" stroke="#D9B684" stroke-dasharray="3 3"/>
+            <rect x="134" y="164" width="96" height="78" rx="10" fill="#2A2727" stroke="#5A5350"/>
+            <text x="146" y="188" fill="#B5A8A8" font-size="9">02</text><text x="146" y="210" fill="#F4F0EC" font-weight="600">ESP32</text><text x="146" y="228" fill="#9E9693" font-size="10">Data Capture</text>
+            <path d="M230 203 H246" stroke="#D9B684" stroke-dasharray="3 3"/>
+            <rect x="246" y="164" width="110" height="78" rx="10" fill="#2A2727" stroke="#5A5350"/>
+            <text x="258" y="188" fill="#B5A8A8" font-size="9">03</text><text x="258" y="210" fill="#F4F0EC" font-weight="600">Signal Prep</text><text x="258" y="228" fill="#9E9693" font-size="10">Python + Vitals</text>
+            <path d="M356 203 H372" stroke="#D9B684" stroke-dasharray="3 3"/>
+            <rect x="372" y="164" width="102" height="78" rx="10" fill="#2A2727" stroke="#D9B684"/>
+            <text x="384" y="188" fill="#D9B684" font-size="9">04</text><text x="384" y="210" fill="#F4F0EC" font-weight="600">XGBoost</text><text x="384" y="228" fill="#9E9693" font-size="10">Model Study</text>
+            <path d="M474 203 H490" stroke="#D9B684" stroke-dasharray="3 3"/>
+            <rect x="490" y="164" width="90" height="78" rx="10" fill="#352B23" stroke="#D9B684"/>
+            <text x="502" y="188" fill="#D9B684" font-size="9">05</text><text x="502" y="210" fill="#F4F0EC" font-weight="600">Output UI</text><text x="502" y="228" fill="#B5A8A8" font-size="10">Estimate</text>
+          </g>
+          <text x="16" y="286" fill="#9E9693" font-family="ui-monospace,Consolas,monospace" font-size="9.5">ONGOING COLLEGE PROTOTYPE &middot; NO CLINICAL OR ACCURACY CLAIMS</text>
+        </svg>
+      </div>
+    </article>
+  </section>
+</main>
+
+<a class="back-doors-pill" href="../index.html#doors">&larr; Back to the doors</a>
+<footer class="site-footer"><div class="shell"><p class="footer-kicker">Open to entry-level roles</p><h2 class="footer-cta-title">Need something built?<span>Let’s make it happen.</span></h2><div class="footer-btns"><button type="button" class="pill-btn pill-btn--light" data-open-hire>Hire me <span class="pill-arrow">&rarr;</span></button><a class="pill-btn pill-btn--dark-outline" href="../index.html#doors">See my work</a></div><div class="footer-cols"><div><p class="footer-col-label">Work</p><div class="footer-work-grid"><a href="../web-development/">Web Development</a><a href="./">Full Stack Projects</a><a href="../ui-ux-design/">UI/UX Design</a><a href="../visual-design/">Visual Design</a></div></div><div><p class="footer-col-label">Navigate</p><ul class="footer-list"><li><a href="../index.html">Home</a></li><li><a href="../index.html#my-story">My story</a></li><li><button type="button" data-open-hire>Contact</button></li></ul></div><div><p class="footer-col-label">Status</p><ul class="footer-status-list"><li>Open to entry-level roles</li><li>Local time <strong data-clock-time>--:--</strong></li></ul></div></div><div class="footer-bottom"><span>&copy; <span id="yr">2026</span> Prabakaran S.</span><div class="footer-bottom-right"><a href="../legal/">Privacy &amp; credits</a><button type="button" data-scroll-top>Back to top &uarr;</button></div></div></div></footer>
+<button type="button" class="fab-top" id="fab-top" aria-label="Scroll back to top">&uarr;</button>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Fullscreen preview"><button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close">&#10005;</button><button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous">&#8249;</button><button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next">&#8250;</button><img id="lb-img" src="" alt=""><p class="lb-cap" id="lb-cap"></p><p class="lb-count" id="lb-count"></p></div>
+
+<div class="hire-overlay" id="hire-overlay" role="dialog" aria-modal="true" aria-labelledby="hire-heading" hidden>
+  <div class="hire-dialog">
+    <div class="hire-top">
+      <span class="hire-eyebrow">Hire me</span>
+      <button type="button" class="hire-x" id="hire-close" aria-label="Close contact dialog">&#10005;</button>
+    </div>
+    <p class="hire-message" id="hire-heading">For any work opportunities, freelance projects or collaborations, please email me at:</p>
+    <a class="hire-email-link" href="mailto:prabasmd03@gmail.com">prabasmd03@gmail.com</a>
+  </div>
+</div>
+
+<script defer src="../js/core.js"></script>
+<script defer src="../js/hire.js"></script>
+</body>
+</html>

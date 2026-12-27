@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#E8E4E0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UI/UX Design — Prabakaran S</title>
+<meta name="description" content="UI/UX design internship, Figma prototyping, Auto Layout systems, and product interfaces by Prabakaran S.">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/favicon.svg?v=2">
+<script>(function(){try{if(localStorage.getItem('ps_theme')==='dark')document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap">
+<link rel="stylesheet" href="../css/tokens.css">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/overlays.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="rope-wrap"><button type="button" class="rope-btn" id="rope-btn" aria-pressed="false" aria-label="Pull rope to switch theme"><span class="rope-cord" id="rope-cord"></span><span class="rope-knob"></span><span class="rope-hint">Pull for lights</span></button></div>
+
+<header class="site-header" id="site-header">
+  <div class="shell header-row">
+    <nav class="nav-desktop" aria-label="Primary">
+      <a href="../index.html">Home</a>
+      <a href="../web-development/">Web Development</a>
+      <a href="../full-stack-projects/">Full Stack Projects</a>
+      <a href="./" aria-current="page">UI/UX Design</a>
+      <a href="../visual-design/">Visual Design</a>
+      <a href="../index.html#my-story">My story</a>
+      <button type="button" data-open-hire>Contact</button>
+    </nav>
+    <button type="button" class="menu-trigger" id="menu-trigger" aria-expanded="false" aria-controls="mobile-drawer">&#9776; Menu</button>
+    <div class="clock-pill"><span class="clock-label">Local time</span><strong data-clock-time>--:--</strong><span class="clock-sep">&bull;</span><span class="clock-date" data-clock-date>IST</span></div>
+  </div>
+</header>
+
+<div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="mobile-drawer-top"><strong>Prabakaran S</strong><button type="button" class="menu-trigger" id="drawer-close" style="display:inline-flex">Close &#10005;</button></div>
+  <ul class="mobile-drawer-list">
+    <li><a href="../index.html"><small>01</small>Home</a></li>
+    <li><a href="../web-development/"><small>02</small>Web Development</a></li>
+    <li><a href="../full-stack-projects/"><small>03</small>Full Stack Projects</a></li>
+    <li><a href="./"><small>04</small>UI/UX Design</a></li>
+    <li><a href="../visual-design/"><small>05</small>Visual Design</a></li>
+    <li><button type="button" data-open-hire><small>06</small>Contact</button></li>
+  </ul>
+  <p style="margin:0;color:var(--muted);font-size:0.84rem">Coimbatore, Tamil Nadu &middot; IST <span data-clock-time>--:--</span></p>
+</div>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="shell">
+      <h1>UI/UX Design</h1>
+      <p>Interfaces researched, structured, and prototyped in Figma — grounded in my NextSkill UI/UX internship and implemented directly in real web applications.</p>
+    </div>
+  </section>
+
+  <section class="shell case-list">
+    <!-- NextSkill Internship -->
+    <article class="case-card">
+      <div>
+        <p class="case-kicker">Internship Training &middot; Dec 22, 2025 – Jan 9, 2026</p>
+        <h2>NextSkill Technologies</h2>
+        <p class="case-sub">UI/UX Design Intern &middot; Coimbatore &middot; Cert ID: NS26/01/CERT458</p>
+        <p class="case-desc">Designed landing pages, e-commerce website screens, and AI agent interfaces in Figma. Built reusable cards, buttons, inputs, and navigation components using Auto Layout, and turned hand-drawn logos into digital assets.</p>
+        <ul class="chip-row"><li>Figma</li><li>Auto Layout</li><li>Wireframing</li><li>Prototyping</li><li>Adobe XD (Familiarity)</li></ul>
+        <p class="honest-banner">Note: Standalone Figma mockup image files are not yet added to this repository; shown here with the verified internship certificate.</p>
+      </div>
+      <div class="monitor-mock" data-lb data-lb-group="uiux-cert" data-lb-src="../assets/certificates/nextskill-uiux.jpeg" data-caption="NextSkill Technologies — UI/UX Design Internship Certificate (Dec 22, 2025 – Jan 9, 2026)">
+        <div class="monitor-bezel"><div class="monitor-screen" style="background:#EAE6E2"><img src="../assets/certificates/nextskill-uiux.jpeg" alt="NextSkill UI/UX Design Internship Certificate" style="object-fit:contain"></div></div>
+        <div class="monitor-neck" aria-hidden="true"></div><div class="monitor-foot" aria-hidden="true"></div>
+      </div>
+    </article>
+
+    <!-- Implemented Interface Craft: ResolveX Reports -->
+    <article class="case-card">
+      <div>
+        <p class="case-kicker">Product Interface System</p>
+        <h2>ResolveX Dashboard &amp; Analytics</h2>
+        <p class="case-sub">Clear hierarchy for operational ticket workflows</p>
+        <p class="case-desc">Status chips, priority badges, filtered tables, readable incident detail timelines, and chart summaries designed to keep IT support teams focused on high-priority issues.</p>
+        <ul class="chip-row"><li>Design Hierarchy</li><li>Dashboard UI</li><li>Status Systems</li><li>Responsive Layout</li></ul>
+      </div>
+      <div class="monitor-mock" data-lb data-lb-group="uiux-rx" data-lb-src="../assets/resolvex/reports-analytics.png" data-caption="ResolveX Reports &amp; Analytics Interface">
+        <div class="monitor-bezel"><div class="monitor-screen"><img src="../assets/resolvex/reports-analytics.png" alt="ResolveX reports UI" width="1440" height="900"></div></div>
+        <div class="monitor-neck" aria-hidden="true"></div><div class="monitor-foot" aria-hidden="true"></div>
+      </div>
+    </article>
+
+    <!-- Implemented Interface Craft: Tripzo Search & Discovery -->
+    <article class="case-card">
+      <div>
+        <p class="case-kicker">Consumer Travel UI</p>
+        <h2>Tripzo Discovery &amp; Booking Flow</h2>
+        <p class="case-sub">Multi-service search tabs &amp; regional discovery cards</p>
+        <p class="case-desc">Unified tabbed search widget for flights, hotels, cars, and experiences paired with regional cards featuring clear INR pricing and readable card spacing.</p>
+        <ul class="chip-row"><li>User Flows</li><li>Card Design</li><li>Visual Clarity</li><li>Mobile-First</li></ul>
+      </div>
+      <div class="monitor-mock" data-lb data-lb-group="uiux-tz" data-lb-src="../assets/tripzo/destinations.jpg" data-caption="Tripzo Regional Discovery Cards">
+        <div class="monitor-bezel"><div class="monitor-screen"><img src="../assets/tripzo/destinations.jpg" alt="Tripzo regional destination cards" width="1872" height="799"></div></div>
+        <div class="monitor-neck" aria-hidden="true"></div><div class="monitor-foot" aria-hidden="true"></div>
+      </div>
+    </article>
+  </section>
+</main>
+
+<a class="back-doors-pill" href="../index.html#doors">&larr; Back to the doors</a>
+<footer class="site-footer"><div class="shell"><p class="footer-kicker">Open to entry-level roles</p><h2 class="footer-cta-title">Need something built?<span>Let’s make it happen.</span></h2><div class="footer-btns"><button type="button" class="pill-btn pill-btn--light" data-open-hire>Hire me <span class="pill-arrow">&rarr;</span></button><a class="pill-btn pill-btn--dark-outline" href="../index.html#doors">See my work</a></div><div class="footer-cols"><div><p class="footer-col-label">Work</p><div class="footer-work-grid"><a href="../web-development/">Web Development</a><a href="../full-stack-projects/">Full Stack Projects</a><a href="./">UI/UX Design</a><a href="../visual-design/">Visual Design</a></div></div><div><p class="footer-col-label">Navigate</p><ul class="footer-list"><li><a href="../index.html">Home</a></li><li><a href="../index.html#my-story">My story</a></li><li><button type="button" data-open-hire>Contact</button></li></ul></div><div><p class="footer-col-label">Status</p><ul class="footer-status-list"><li>Open to entry-level roles</li><li>Local time <strong data-clock-time>--:--</strong></li></ul></div></div><div class="footer-bottom"><span>&copy; <span id="yr">2026</span> Prabakaran S.</span><div class="footer-bottom-right"><a href="../legal/">Privacy &amp; credits</a><button type="button" data-scroll-top>Back to top &uarr;</button></div></div></div></footer>
+<button type="button" class="fab-top" id="fab-top" aria-label="Scroll back to top">&uarr;</button>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Fullscreen preview"><button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close">&#10005;</button><button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous">&#8249;</button><button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next">&#8250;</button><img id="lb-img" src="" alt=""><p class="lb-cap" id="lb-cap"></p><p class="lb-count" id="lb-count"></p></div>
+
+<div class="hire-overlay" id="hire-overlay" role="dialog" aria-modal="true" aria-labelledby="hire-heading" hidden>
+  <div class="hire-dialog">
+    <div class="hire-top">
+      <span class="hire-eyebrow">Hire me</span>
+      <button type="button" class="hire-x" id="hire-close" aria-label="Close contact dialog">&#10005;</button>
+    </div>
+    <p class="hire-message" id="hire-heading">For any work opportunities, freelance projects or collaborations, please email me at:</p>
+    <a class="hire-email-link" href="mailto:prabasmd03@gmail.com">prabasmd03@gmail.com</a>
+  </div>
+</div>
+
+<script defer src="../js/core.js"></script>
+<script defer src="../js/hire.js"></script>
+</body>
+</html>

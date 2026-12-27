@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Geometric prism emblem">
+  <rect width="64" height="64" rx="16" fill="#0B1E14"/>
+  <!-- Outer precision facets (design & technology) -->
+  <polygon points="32,10 52,22 52,42 32,54 12,42 12,22" fill="#173826"/>
+  <polygon points="32,10 52,22 32,33 12,22" fill="#AFFC41"/>
+  <polygon points="12,22 32,33 32,54 12,42" fill="#3B8E4A"/>
+  <!-- Subtle dark negative-space core node (creativity spark) -->
+  <circle cx="32" cy="33" r="6.5" fill="#0B1E14"/>
+  <circle cx="32" cy="33" r="3" fill="#AFFC41"/>
+</svg>
